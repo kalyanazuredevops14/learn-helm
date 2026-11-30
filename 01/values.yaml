@@ -1,4 +1,2 @@
 job:
   enabled: false
-
-service_type: ClusterIP
