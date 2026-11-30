@@ -5,7 +5,7 @@ metadata:
   labels:
     app: roboshop-{{ .Values.app_name }}
 spec:
-  type: {{ .Values.service_type | default "ClusterIP"}}
+  type: {{ .Values.service_type | default "ClusterIP" }}
   replicas: 1
   selector:
     matchLabels:
