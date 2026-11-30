@@ -8,3 +8,6 @@ config_map:
   MYSQL_ROOT_PASSWORD : RoboShop@1
   MYSQL_DATABASE : catalogue
   PORT : "8002"
+
+job:
+  enabled: true
