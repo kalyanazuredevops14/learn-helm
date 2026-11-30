@@ -1,2 +1,9 @@
 app_name: catalogue
 app_port: 8002
+config-map:
+  MYSQL_HOST : mysql-dev.kaldevops14.online
+  MYSQL_USER : catalogue
+  MYSQL_PASSWORD : RoboShop@1
+  MYSQL_ROOT_PASSWORD : RoboShop@1
+  MYSQL_DATABASE : catalogue
+  PORT : "8002"
