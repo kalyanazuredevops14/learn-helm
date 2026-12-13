@@ -7,3 +7,4 @@ all:
 
 del:
 	@for component_name in cart catalogue frontend orders payment ratings shipping user; do  helm uninstall $$component_name -n roboshop ; done
+	@kubectl delete ns roboshop
