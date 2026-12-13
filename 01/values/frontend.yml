@@ -1,4 +1,7 @@
 app_name: frontend
 app_port: 80
 
-service_type: LoadBalancer
+# service_type: LoadBalancer # Commented this moved to ingress
+
+ingress:
+  enabled: true
