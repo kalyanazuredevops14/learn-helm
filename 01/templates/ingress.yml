@@ -8,8 +8,8 @@ metadata:
 
 spec:
   rules:
-  http:
     - host: {{ .Values.app_name }}-dev.kaldevops14.online
+      http:
         paths:
           - path: /
             pathType: Exact
