@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: roboshop-{{ .Values.app_name }}
-        image: kaldevops14.azurecr.io/roboshop-{{ .Values.app_name }}::{{ .Values.github_sha }}
+        image: kaldevops14.azurecr.io/roboshop-{{ .Values.app_name }}:{{ .Values.github_sha }}
         envFrom:
           - configMapRef:
               name: roboshop-{{ .Values.app_name }}
